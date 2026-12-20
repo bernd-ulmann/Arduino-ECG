@@ -1,4 +1,7 @@
 # Arduino-ECG: A simple and tiny ECG system
+
+![Arduino_ECG](Arduino_ECG.jpg)
+
 This repository contains the source code and hardware description of a simple Arduino based ECG device. 
 
 When I built my first ECG system in the 1980, I was guided by a book describing the basics of 
