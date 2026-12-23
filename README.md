@@ -57,7 +57,7 @@ low the system enters a test mode where it replays a single PQRST-curve over and
 is mainly useful for debugging and demonstration purposes. However, the system will run fine without
 these two pins connected. 
 
-The beautiful enclosure was developed by my friend Victor (the STL file will follow soon). Here is 
+The beautiful enclosure was developed by my friend V. Martin (the STL file will follow soon). Here is 
 a short description of the design process: [Geh&auml;use f&uuml;r den EKG-Aufbau](EKG140_Montage.pdf)
 
 # Software
