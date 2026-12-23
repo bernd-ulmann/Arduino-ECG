@@ -52,8 +52,24 @@ on the use of the lead-off detection circuitry):
 ||D51|IN|Stop (low)|
 ||D49|IN|Test (low)|
 
+The digital inputs D51 and D49 are optional. If D51 is tied low, the system halts. If D49 is tied 
+low the system enters a test mode where it replays a single PQRST-curve over and over again. This
+is mainly useful for debugging and demonstration purposes. However, the system will run fine without
+these two pins connected. 
+
+The beautiful enclosure was developed by my friend Victor (the STL file will follow soon). Here is 
+a short description of the design process: [Geh&auml;use f&uuml;r den EKG-Aufbau](EKG140_Montage.pdf)
+
 # Software
-The [program](Arduino_ECG) is incredibly short:
+The system is pretty basic (and leaves much room for enhancements, most notably an "R" detection 
+would be nice and could be the basis for a BPM display). The screen shows four graphic elements:
+
+In the upper left and right corner are two coloured rectangles. Depending on the mode of operation they show different colors:
+- In test mode both are blue (D51 low).
+- When the system is stopped (D49 low) both are yellow.
+- When the system is running and gathering data both are green. If any of the two chest electrodes gets disconnected the left or right (or both) rectangles is switched to red and data sampling is halted.
+
+The [actual program](Arduino_ECG) is incredibly short:
 ```
 /*
 **
