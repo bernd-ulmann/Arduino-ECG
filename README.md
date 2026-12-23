@@ -247,14 +247,14 @@ void sample_and_display() {
     disp.Set_Draw_color(WHITE);
     disp.Draw_Line(x - 1, y_old, x, y);
 
-    yb_old[x] = y_old;                           // Remember the new line's coordinates for future erasure.
+    yb_old[x] = y_old;                          // Remember the new line's coordinates for future erasure.
     yb[x] = y;
   }
 
   y_old = y;
 
   x++;
-  if (x == WIDTH)                                 // Wrap around the display.
+  if (x == WIDTH)                               // Wrap around the display.
     x = 0;
 }
 
